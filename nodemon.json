@@ -1,0 +1,9 @@
+{
+  "ignore": [
+    "node_modules",
+    ".git",
+    "package-lock.json",
+    "*.log"
+  ],
+  "ext": "js,json,env"
+}
